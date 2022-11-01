@@ -1,3 +1,6 @@
 # 10/31/22
-## 11:00 am - 12:15 pm codecademy (variables, conditionals and logic, loops)
+## 12:00 pm - 1:15 pm codecademy (variables, conditionals and logic, loops)
 ## 6:30 pm - 8:30 pm codecademy (vectors, functions)
+# 11/1/22
+## 12:00 pm - 1:15 pm codecademy (classes & objects, references & pointers) 
+## Finished the codecademy course!
