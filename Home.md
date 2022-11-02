@@ -4,3 +4,5 @@
 # 11/1/22
 ## 12:00 pm - 1:15 pm codecademy (classes & objects, references & pointers) 
 ## Finished the codecademy course!
+# 11/2/22
+## 12:00 pm - 1:15 pm Tried to set up c++ in VScode
