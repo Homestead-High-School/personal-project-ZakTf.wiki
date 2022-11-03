@@ -6,3 +6,5 @@
 ## Finished the codecademy course!
 # 11/2/22
 ## 12:00 pm - 1:15 pm Tried to set up c++ in VScode
+# 11/3/22
+## 12:00 pm - 1:15 pm Tried to set up c++ in VScode again, decided to use VS instead
