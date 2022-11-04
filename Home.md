@@ -10,3 +10,5 @@
 ## 12:00 pm - 1:15 pm Tried to set up c++ in VScode again, decided to try VS instead
 ## 6:30 pm - 8:30 pm Finally set everything up and created a simple test program
 ## 8:30 pm - 9:00 pm Begin working on tic-tac-toe program from scratch
+# 11/4/22
+## 12:00 pm - 1:15 pm Continued work on tic-tac-toe program
