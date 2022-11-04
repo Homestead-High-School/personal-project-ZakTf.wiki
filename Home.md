@@ -1,14 +1,14 @@
-# 10/31/22
+# 10/31/22 Learning C++
 ## 12:00 pm - 1:15 pm codecademy (variables, conditionals and logic, loops)
 ## 6:30 pm - 8:30 pm codecademy (vectors, functions)
-# 11/1/22
+# 11/1/22 Learning C++
 ## 12:00 pm - 1:15 pm codecademy (classes & objects, references & pointers) 
 ## Finished the codecademy course!
-# 11/2/22
+# 11/2/22 Coding C++ Terminal
 ## 12:00 pm - 1:15 pm Tried to set up c++ in VScode
-# 11/3/22
+# 11/3/22 Coding C++ Terminal
 ## 12:00 pm - 1:15 pm Tried to set up c++ in VScode again, decided to try VS instead
 ## 6:30 pm - 8:30 pm Finally set everything up and created a simple test program
 ## 8:30 pm - 9:00 pm Begin working on tic-tac-toe program from scratch
-# 11/4/22
+# 11/4/22 Coding C++ Terminal
 ## 12:00 pm - 1:15 pm Continued work on tic-tac-toe program
