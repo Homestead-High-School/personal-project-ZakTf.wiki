@@ -12,3 +12,4 @@
 ## 8:30 pm - 9:00 pm Begin working on tic-tac-toe program from scratch
 # 11/4/22 Coding C++ Terminal
 ## 12:00 pm - 1:15 pm Continued work on tic-tac-toe program
+## 7:00 pm - 8:00 pm Finished the tic-tac-toe program!
