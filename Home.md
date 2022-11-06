@@ -13,7 +13,7 @@
 # 11/4/22 Coding C++ Terminal
 ## 12:00 pm - 1:15 pm Continued work on tic-tac-toe program
 ## 7:00 pm - 8:00 pm Finished the tic-tac-toe program!
-# 11/4/22 Coding C++ Empty Project Game
+# 11/6/22 Coding C++ Empty Project Game
 ## 10:30 am - 12:20 pm Began Learning about game development in c++
      Took notes and watched Dan Zaidan tutorials #0 and #1 
      Created an empty window from scratch 
