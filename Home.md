@@ -18,10 +18,17 @@
      Took notes and watched Dan Zaidan tutorials #0 and #1 
      Created an empty window from scratch 
 # 11/7/22 Coding C++ Empty Project Game
-## 10:30 am - 12:20 pm Continued learning about game development in c++
+## 12:00 pm - 1:15 pm Continued learning about game development in c++
      Started tutorial #2 and took notes
      Created a buffer and changed the color of the window 
 ## 6:00 pm - 8:00 pm Continued learning about game development in c++
      Finished tutorial #2
      Created rectangles and made them able change shape relative to window size
+# 11/8/22 Coding C++ Empty Project Game
+## 12:00 pm - 1:15 pm Continued learning about game development in c++
+     Finished tutorial #3
+     Can now move shapes with arrow keys
+
+
+
 
