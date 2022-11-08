@@ -21,5 +21,7 @@
 ## 10:30 am - 12:20 pm Continued learning about game development in c++
      Started tutorial #2 and took notes
      Created a buffer and changed the color of the window 
-
+## 6:00 pm - 8:00 pm Continued learning about game development in c++
+     Finished tutorial #2
+     Created rectangles and made them able change shape relative to window size
 
