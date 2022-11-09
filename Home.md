@@ -31,7 +31,9 @@
 ## 4:30 pm - 7:10 pm Continued learning about game development in c++
      Finished tutorial #4
      Implemented collisions, position, velocity, and acceleration of objects
-
+# 11/9/22 Coding C++ Empty Project Game
+## 12:00 pm - 1:15 pm Continued learning about game development in c++
+     Implemented a scoreboard
 
 
 
