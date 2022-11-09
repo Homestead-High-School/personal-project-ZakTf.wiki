@@ -28,6 +28,9 @@
 ## 12:00 pm - 1:15 pm Continued learning about game development in c++
      Finished tutorial #3
      Can now move shapes with arrow keys
+## 4:30 pm - 7:10 pm Continued learning about game development in c++
+     Finished tutorial #4
+     Implemented collisions, position, velocity, and acceleration of objects
 
 
 
