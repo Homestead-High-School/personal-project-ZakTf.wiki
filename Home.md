@@ -34,6 +34,12 @@
 # 11/9/22 Coding C++ Empty Project Game
 ## 12:00 pm - 1:15 pm Continued learning about game development in c++
      Implemented a scoreboard
+## 10:34 am - 1:15 pm Making the game my own 
+     Added color changing paddles
+     Continuously incremented ball velocity when hit
+     Added a "god mode" function
+     Began working on spinning obstacles 
+     Perfected the scoreboard and added finishing touches
 
 
 
