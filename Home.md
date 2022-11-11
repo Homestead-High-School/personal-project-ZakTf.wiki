@@ -37,9 +37,10 @@
 ## 10:34 am - 1:15 pm Making the game my own 
      Added color changing paddles
      Continuously incremented ball velocity when hit
-     Added a "god mode" function
      Began working on spinning obstacles 
-     Perfected the scoreboard and added finishing touches
-
+     Perfected the scoreboard and added finishing touches to it
+## 6:00 pm - 8:20 pm Making the game my own 
+     Finished the collision for state 1 of colliders
+     Made the collision speed random for the colliders
 
 
