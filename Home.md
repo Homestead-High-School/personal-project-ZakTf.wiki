@@ -41,7 +41,12 @@
      Began working on spinning obstacles 
      Perfected the scoreboard and added finishing touches to it
 ## 6:00 pm - 8:20 pm Making the game my own 
-     Finished the collision for state 1 of colliders
-     Made the collision speed random for the colliders
-
+     Finished the collision for state 1 of the spinners
+     Made the collision speed random for the spinner
+# 11/11/22 Coding C++ Empty Project Game
+## 12:00 pm - 1:15 pm Making the game my own 
+     Finished half of the collision for state 2 of the spinners
+## 5:00 pm - 7:00 pm
+     Fully completed the collisions for the spinners
+     Implemented time based function for spinner states
 
