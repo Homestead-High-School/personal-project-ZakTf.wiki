@@ -49,4 +49,7 @@
 ## 5:00 pm - 7:00 pm
      Fully completed the collisions for the spinners
      Implemented time based function for spinner states
+# 11/13/22 Coding C++ Empty Project Game
+## 4:00 pm - 5:20 pm
+     Implemented time based portals
 
