@@ -52,4 +52,6 @@
 # 11/13/22 Coding C++ Empty Project Game
 ## 4:00 pm - 5:20 pm
      Implemented time based portals
-
+# 11/14/22 Coding C++ Empty Project Game
+## 12:00 pm - 1:15
+     Implemented pause function and began work on title screen
