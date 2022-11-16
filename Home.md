@@ -58,3 +58,6 @@
 # 11/15/22 Coding C++ Empty Project Game
 ## 12:00 pm - 1:15 pm
      Worked on making collisions better and title screen
+# 11/16/22 Coding C++ Empty Project Game
+## 12:54 pm - 1:42 pm
+     Finished the scoreboard
