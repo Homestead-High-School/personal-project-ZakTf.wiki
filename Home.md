@@ -18,6 +18,10 @@
      Took notes and watched Dan Zaidan tutorials #0 and #1 
      Created an empty window from scratch 
 # 11/7/22 Coding C++ Empty Project Game
+## Reflection:
+     -Feelin on track so far 
+     -Not sure if I will be able to get a complete final product
+     -Hardest challenge so far was getting an IDE to work
 ## 12:00 pm - 1:15 pm Continued learning about game development in c++
      Started tutorial #2 and took notes
      Created a buffer and changed the color of the window 
